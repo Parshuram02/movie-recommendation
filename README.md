@@ -2,6 +2,8 @@
 
 A modern, responsive Python desktop application that recommends movies based on a content-based filtering algorithm. Built with `tkinter`, `customtkinter`, `pandas`, and `scikit-learn`.
 
+![CineSage UI](assets/ui_mockup.png)
+
 ## 🌟 Features
 
 - **Intelligent Recommendations**: Suggests movies based on keywords, cast, genres, and director using cosine similarity.
